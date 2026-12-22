@@ -54,7 +54,7 @@ curl -sS -X POST https://api.fasticerentals.com/mcp \
 ## Available Tools, Resources & Prompts
 
 ### Tools (all read-only, non-destructive, idempotent)
-- **`search_equipment`** — Filter the live commercial rental catalog by category (`ice_machine`, `reach_in`, `back_bar`, `walk_in`), ice type, capacity (`lb/day`), door count, voltage, brand, or search query. Returns live all-inclusive monthly rent, installation fee, specs, and a pre-filled `quote_url`.
+- **`search_equipment`** — Filter the live commercial rental catalog by category (`ice_machine`, `reach_in`, `back_bar`, `walk_in`), ice type, capacity (`lb/day`), door count, voltage, brand, or search query. Returns live all-inclusive monthly rent, one-time delivery & setup fee, specs, and a pre-filled `quote_url`.
 - **`recommend_ice_machine`** — Estimate daily ice production needs from restaurant seats, hotel rooms, daily iced drinks, or target `lb/day` and return matching commercial ice machine rental recommendations with live monthly pricing.
 - **`get_instant_quote`** — Price single units or multi-unit commercial equipment bundles using Fast Ice Rentals' live quoting engine (including compatible storage bins and multi-unit volume pricing) and return a pre-filled online review link.
 - **`get_leasing_terms`** — Return factual lease inclusions, 48-state + D.C. service coverage, standard hookup assumptions, and online checkout steps.
