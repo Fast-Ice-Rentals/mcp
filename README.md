@@ -2,7 +2,12 @@
 
 Official Model Context Protocol (MCP) server documentation and registry manifest for **[Fast Ice Rentals](https://www.fasticerentals.com)** (`com.fasticerentals/rentals`).
 
-Fast Ice Rentals provides all-inclusive nationwide commercial ice machine, reach-in refrigerator/freezer, back-bar cooler, and walk-in cooler rentals across the 48 contiguous U.S. states and Washington, D.C. One fixed monthly rental includes the equipment, scheduled preventive maintenance, water filter changes, and wear-and-tear repairs.
+Fast Ice Rentals leases commercial ice machines, reach-in refrigerators and freezers, glass-door display merchandisers, back-bar coolers, prep tables, undercounter units, and walk-in coolers and freezers to businesses across the 48 contiguous U.S. states and Washington, D.C.
+
+- **All-inclusive monthly rent:** the equipment, scheduled preventive maintenance, water filter changes, and wear-and-tear repairs.
+- **Free delivery, setup, and removal** on a 36-month lease. An unusual site (stairs, narrow doors, no elevator, a crane) may have a setup fee, quoted first. Leaving before the term ends has setup and removal charges, shown in the lease.
+- **First month's rent** is charged when we approve the lease and goes toward the first month.
+- **Walk-ins and remote-cooled ice machines are equipment-only:** a one-time Delivery & Freight Fee, and the first month is free from delivery. Installation, maintenance, water filters, and repairs are not included. They are quoted by email.
 
 ## Remote MCP Endpoint
 
@@ -54,10 +59,11 @@ curl -sS -X POST https://api.fasticerentals.com/mcp \
 ## Available Tools, Resources & Prompts
 
 ### Tools (all read-only, non-destructive, idempotent)
-- **`search_equipment`** — Filter the live commercial rental catalog by category (`ice_machine`, `reach_in`, `back_bar`, `walk_in`), ice type, capacity (`lb/day`), door count, voltage, brand, or search query. Returns live all-inclusive monthly rent, one-time delivery & setup fee, specs, and a pre-filled `quote_url`.
+- **`search_equipment`** — Filter the live commercial rental catalog by category (such as `ice_machine`, `reach_in`, or `back_bar`), ice type, capacity (`lb/day`), door count, voltage, brand, or search query. Returns live all-inclusive monthly rent with free delivery and setup, specs, and a pre-filled `quote_url`.
 - **`recommend_ice_machine`** — Estimate daily ice production needs from restaurant seats, hotel rooms, daily iced drinks, or target `lb/day` and return matching commercial ice machine rental recommendations with live monthly pricing.
 - **`get_instant_quote`** — Price single units or multi-unit commercial equipment bundles using Fast Ice Rentals' live quoting engine (including compatible storage bins and multi-unit volume pricing) and return a pre-filled online review link.
-- **`get_leasing_terms`** — Return factual lease inclusions, 48-state + D.C. service coverage, standard hookup assumptions, and online checkout steps.
+- **`get_quote_options`** — List the questions that shape a quote for each equipment type, with the choices, defaults, and whether each choice is priced instantly or by email.
+- **`get_leasing_terms`** — Return factual lease inclusions, first payment, removal and early termination terms, 48-state + D.C. service coverage, standard hookup assumptions, and online checkout steps.
 
 ### Resources & Prompts
 - **`fastice://catalog`** — Live priced commercial equipment catalog summary.
