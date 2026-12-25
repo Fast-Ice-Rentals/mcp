@@ -7,7 +7,7 @@ Fast Ice Rentals leases commercial ice machines, reach-in refrigerators and free
 - **All-inclusive monthly rent:** the equipment, scheduled preventive maintenance, water filter changes, and wear-and-tear repairs.
 - **Free delivery, setup, and removal** on a 36-month lease. An unusual site (stairs, narrow doors, no elevator, a crane) may have a setup fee, quoted first. Leaving before the term ends has setup and removal charges, shown in the lease.
 - **First month's rent** is charged when we approve the lease and goes toward the first month.
-- **Walk-ins and remote-cooled ice machines are equipment-only:** a one-time Delivery & Freight Fee, and the first month is free from delivery. Installation, maintenance, water filters, and repairs are not included. They are quoted by email.
+- **Walk-ins and remote-cooled ice machines are equipment-only:** a one-time Delivery & Freight Fee, and the first month is free from delivery. The customer's own contractor installs them and disconnects them at the end. Installation, maintenance, water filters, and repairs are not included. They are quoted by email.
 
 ## Remote MCP Endpoint
 
@@ -59,7 +59,7 @@ curl -sS -X POST https://api.fasticerentals.com/mcp \
 ## Available Tools, Resources & Prompts
 
 ### Tools (all read-only, non-destructive, idempotent)
-- **`search_equipment`** — Filter the live commercial rental catalog by category (such as `ice_machine`, `reach_in`, or `back_bar`), ice type, capacity (`lb/day`), door count, voltage, brand, or search query. Returns live all-inclusive monthly rent with free delivery and setup, specs, and a pre-filled `quote_url`.
+- **`search_equipment`** — Filter the live commercial rental catalog by category (such as `ice_machine`, `reach_in`, or `back_bar`), ice type, capacity (`lb/day`), door count, voltage, or brand. Returns live all-inclusive monthly rent with free delivery and setup, specs, and a pre-filled `quote_url`.
 - **`recommend_ice_machine`** — Estimate daily ice production needs from restaurant seats, hotel rooms, daily iced drinks, or target `lb/day` and return matching commercial ice machine rental recommendations with live monthly pricing.
 - **`get_instant_quote`** — Price single units or multi-unit commercial equipment bundles using Fast Ice Rentals' live quoting engine (including compatible storage bins and multi-unit volume pricing) and return a pre-filled online review link.
 - **`get_quote_options`** — List the questions that shape a quote for each equipment type, with the choices, defaults, and whether each choice is priced instantly or by email.
